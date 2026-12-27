@@ -1,0 +1,43 @@
+[
+  {
+    "siparis_no": "10045",
+    "musteri_kodu": "MST-104",
+    "urunler": [
+      { "urun_id": "URN-001", "adet": 2 }
+    ],
+    "toplam_tl": 1040,
+    "durum": "kargoda",
+    "takip_no": "123456"
+  },
+  {
+    "siparis_no": "10046",
+    "musteri_kodu": "MST-108",
+    "urunler": [
+      { "urun_id": "URN-002", "adet": 1 }
+    ],
+    "toplam_tl": 2100,
+    "durum": "alındı",
+    "takip_no": null
+  },
+  {
+    "siparis_no": "10047",
+    "musteri_kodu": "MST-112",
+    "urunler": [
+      { "urun_id": "URN-003", "adet": 1 },
+      { "urun_id": "URN-005", "adet": 2 }
+    ],
+    "toplam_tl": 1560,
+    "durum": "hazırlanıyor",
+    "takip_no": null
+  },
+  {
+    "siparis_no": "10048",
+    "musteri_kodu": "MST-119",
+    "urunler": [
+      { "urun_id": "URN-004", "adet": 3 }
+    ],
+    "toplam_tl": 1680,
+    "durum": "teslim",
+    "takip_no": "123459"
+  }
+]
