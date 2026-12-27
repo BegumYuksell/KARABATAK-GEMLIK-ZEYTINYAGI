@@ -1,0 +1,224 @@
+:root {
+  --color-bg: #f7f3e8;
+  --color-surface: #fffdf7;
+  --color-olive: #46582c;
+  --color-olive-dark: #303d1e;
+  --color-text: #24291c;
+  --color-muted: #59614e;
+  --color-border: #d8d4c4;
+  --color-gold: #b47818;
+  --color-amber-light: #f8e5b8;
+  --color-green-light: #e0e9d1;
+  --radius: 12px;
+  --space: 1rem;
+  --content-width: 1120px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  padding: 1.5rem max(var(--space), calc((100% - var(--content-width)) / 2));
+  background: var(--color-olive-dark);
+  color: var(--color-surface);
+  border-bottom: 4px solid var(--color-gold);
+}
+
+header h1 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.2;
+}
+
+header p {
+  margin: 0.4rem 0 0;
+}
+
+main {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space);
+}
+
+main section {
+  min-width: 0;
+  margin: 1.25rem 0;
+  padding: 1.25rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+section h2, section h3 {
+  margin: 0 0 var(--space);
+  color: var(--color-olive-dark);
+}
+
+#urunler-bolumu table, #urunler-bolumu tbody {
+  display: block;
+  width: 100%;
+}
+
+#urunler-bolumu thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#urunler-bolumu tbody {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space);
+}
+
+#urun-listesi-govde tr {
+  display: block;
+  padding: var(--space);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+#urun-listesi-govde td {
+  display: block;
+}
+
+#urun-listesi-govde td:first-child {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+#urun-listesi-govde td:first-child::before {
+  content: 'Ürün no: ';
+}
+
+#urun-listesi-govde td:nth-child(2) {
+  margin: 0.35rem 0;
+  color: var(--color-olive-dark);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+#urun-listesi-govde td:last-child {
+  margin-top: 0.5rem;
+  color: var(--color-olive-dark);
+  font-weight: 700;
+}
+
+#urun-listesi-govde td:last-child::after {
+  content: ' TL';
+}
+
+form label {
+  display: block;
+  margin: 0.75rem 0 0.3rem;
+  color: var(--color-olive-dark);
+  font-weight: 700;
+}
+
+form input, form select, form button {
+  font: inherit;
+}
+
+form input, form select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+form button {
+  margin-top: var(--space);
+  padding: 0.65rem 1.1rem;
+  color: var(--color-surface);
+  background: var(--color-olive);
+  border: 1px solid var(--color-olive);
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: var(--color-olive-dark);
+}
+
+form input:focus-visible, form select:focus-visible, form button:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+#sorgu-sonuc-alani:not([hidden]) {
+  margin-top: var(--space);
+  padding: var(--space);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+#sonuc-durum {
+  display: inline-block;
+  padding: 0.15rem 0.65rem;
+  color: var(--color-olive-dark);
+  background: var(--color-green-light);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+#durum-gecmisi-bolumu {
+  overflow-x: auto;
+}
+
+#durum-gecmisi-bolumu table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+#durum-gecmisi-bolumu th, #durum-gecmisi-bolumu td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+#durum-gecmisi-bolumu th {
+  color: var(--color-olive-dark);
+  background: var(--color-green-light);
+}
+
+#gecmis-tablo-govde td:nth-child(3) {
+  color: #68450b;
+  background: var(--color-amber-light);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  main section {
+    padding: var(--space);
+  }
+
+  #urunler-bolumu tbody {
+    grid-template-columns: 1fr;
+  }
+
+  form button {
+    width: 100%;
+  }
+}
