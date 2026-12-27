@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemlik Zeytinyağı - Üretici Hüseyin Bey</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gemlik Zeytinyağı</h1>
+    <p>Üretici: Hüseyin Bey | Sipariş ve Kargo Takip Sistemi</p>
+  </header>
+
+  <main>
+    <!-- BÖLÜM 1: ÜRÜN LİSTELEME -->
+    <section id="urunler-bolumu">
+      <h2>Ürünlerimiz</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Ürün Adı</th>
+            <th>Hacim</th>
+            <th>Fiyat (TL)</th>
+          </tr>
+        </thead>
+        <tbody id="urun-listesi-govde">
+          <!-- JavaScript ile dinamik doldurulacak -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- BÖLÜM 2: SİPARİŞ ALMA -->
+    <section id="siparis-olustur-bolumu">
+      <h2>Yeni Sipariş Oluştur</h2>
+      <form id="siparis-formu" novalidate>
+        <div>
+          <label for="musteri-ad">Müşteri Adı Soyadı:</label>
+          <input type="text" id="musteri-ad" required placeholder="Örn: Ahmet Yılmaz" />
+        </div>
+
+        <div>
+          <label for="urun-secim">Ürün Seçiniz:</label>
+          <select id="urun-secim" required>
+            <!-- JavaScript ile dinamik doldurulacak -->
+          </select>
+        </div>
+
+        <div>
+          <label for="siparis-adet">Adet:</label>
+          <input type="number" id="siparis-adet" min="1" value="1" required />
+        </div>
+
+        <div>
+          <strong>Toplam Tutar: <span id="onizleme-toplam">0</span> TL</strong>
+        </div>
+
+        <button type="submit">Siparişi Oluştur</button>
+      </form>
+      <p id="siparis-mesaj" role="status"></p>
+    </section>
+
+    <!-- BÖLÜM 3: SİPARİŞ NO / TAKİP NO İLE SORGULAMA -->
+    <section id="siparis-sorgula-bolumu">
+      <h2>Sipariş Sorgulama</h2>
+      <form id="sorgu-formu" novalidate>
+        <div>
+          <label for="sorgu-degeri">Sipariş No veya Takip No:</label>
+          <input type="text" id="sorgu-degeri" required placeholder="Örn: 10045 veya 123456" />
+        </div>
+        <button type="submit">Sorgula</button>
+      </form>
+      <p id="sorgu-mesaj" role="status"></p>
+
+      <!-- Sorgu Sonucu Alanı -->
+      <div id="sorgu-sonuc-alani" hidden>
+        <h3>Sipariş Özeti</h3>
+        <ul>
+          <li><strong>Sipariş No:</strong> <span id="sonuc-siparis-no"></span></li>
+          <li><strong>Takip No:</strong> <span id="sonuc-takip-no"></span></li>
+          <li><strong>Müşteri:</strong> <span id="sonuc-musteri-ad"></span></li>
+          <li><strong>Ürün:</strong> <span id="sonuc-urun-ad"></span></li>
+          <li><strong>Adet:</strong> <span id="sonuc-adet"></span></li>
+          <li><strong>Toplam:</strong> <span id="sonuc-toplam"></span> TL</li>
+          <li><strong>Güncel Durum:</strong> <span id="sonuc-durum"></span></li>
+          <li><strong>Oluşturma Tarihi:</strong> <span id="sonuc-tarih"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 4: DURUM GÜNCELLEME -->
+    <section id="durum-guncelle-bolumu">
+      <h2>Sipariş Durumu Güncelle</h2>
+      <form id="durum-formu" novalidate>
+        <div>
+          <label for="guncelle-siparis-no">Sipariş No:</label>
+          <input type="text" id="guncelle-siparis-no" required placeholder="Örn: 10045" />
+        </div>
+
+        <div>
+          <label for="yeni-durum">Yeni Durum:</label>
+          <select id="yeni-durum" required>
+            <option value="alındı">alındı</option>
+            <option value="hazırlanıyor">hazırlanıyor</option>
+            <option value="kargoda">kargoda</option>
+            <option value="teslim">teslim</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="durum-aciklama">Açıklama:</label>
+          <input type="text" id="durum-aciklama" required placeholder="Örn: Kargo şubesine teslim edildi" />
+        </div>
+
+        <button type="submit">Durumu Güncelle</button>
+      </form>
+      <p id="durum-mesaj" role="status"></p>
+    </section>
+
+    <!-- BÖLÜM 5: TARİHLİ SİPARİŞ DURUMLARI GEÇMİŞ TABLOSU -->
+    <section id="durum-gecmisi-bolumu">
+      <h2>Sipariş Durum Geçmişi</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Sipariş No</th>
+            <th>Durum</th>
+            <th>Tarih</th>
+            <th>Açıklama</th>
+          </tr>
+        </thead>
+        <tbody id="gecmis-tablo-govde">
+          <!-- JavaScript ile dinamik doldurulacak -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
