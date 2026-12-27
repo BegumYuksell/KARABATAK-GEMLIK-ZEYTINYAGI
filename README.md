@@ -1,7 +1,7 @@
 # Gemlik Zeytinyağı (Üretici Hüseyin Bey)
 
 ## Canlı Site
-[Gemlik Zeytinyağı Web Uygulamasını Aç](https://begumyuksel1.github.io/KARABATAK-GEMLIK-ZEYTINYAGI/)
+[Gemlik Zeytinyağı Web Uygulamasını Aç](https://BegumYuksell.github.io/KARABATAK-GEMLIK-ZEYTINYAGI/)
 
 ## Projenin Amacı
 **Gemlik Zeytinyağı (Üretici Hüseyin Bey)**, yerel zeytinyağı üreticisinin ürünlerini sergilemek ve sipariş süreçlerini takip etmek amacıyla geliştirilen, tamamen tarayıcı içi (client-side) çalışan bir internet programcılığı üniversite takım projesidir. Uygulama herhangi bir sunucu veya veritabanı gerektirmeden `localStorage` desteği ile çalışır.
