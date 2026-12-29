@@ -10,7 +10,7 @@
 ## Ekip ve Roller
 | Ekip Üyesi | Rol / Sorumluluk |
 | :--- | :--- |
-| **Begüm Yüksel** | Proje Yöneticisi (Planlama, GitHub depo yönetimi, `README.md`, Etik/Güvenlik ve teslim koordinasyonu) |
+| **Begüm Yüksel** | Proje Yöneticisi |
 | **Berat Yıldırım** | Tasarımcı |
 | **Elif Merve Yıldırım** | İçerik |
 | **Hanım Ceren Çiçek** | Kodcu |
