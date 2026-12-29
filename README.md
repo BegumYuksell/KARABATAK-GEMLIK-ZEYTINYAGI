@@ -1,5 +1,5 @@
 ##Canlı Site
-[Gemlik Zeytinyağı Web Uygulamasını Aç] (https://Begumyuksel1.github.io/KARABATAK-GEMLIK-ZEYTINYAGI/)
+[Gemlik Zeytinyağı Web Uygulamasını Aç] (https://Begumyuksell.github.io/KARABATAK-GEMLIK-ZEYTINYAGI/)
 
 
 # Gemlik Zeytinyağı (Üretici Hüseyin Bey)
